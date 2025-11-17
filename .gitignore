@@ -1,0 +1,19 @@
+# Data sensitif dan konfigurasi
+secure_data/
+*.env
+config.php
+
+# Log files
+*.log
+
+# Session / temporary files
+sessions/
+cache/
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Jupyter notebook (opsional)
+*.ipynb
