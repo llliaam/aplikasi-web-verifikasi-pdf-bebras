@@ -1,5 +1,5 @@
 # Data sensitif dan konfigurasi
-secure_data/
+# secure_data/
 *.env
 config.php
 
